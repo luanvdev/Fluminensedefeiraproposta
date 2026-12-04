@@ -7,7 +7,7 @@
   var LOGO = 'assets/logo.png';
   var cur = location.pathname.split('/').pop() || 'index.html';
   if (cur.indexOf('.') < 0) cur += '.html';
-  function ativo(h) { return h === 'a-base.html' ? cur.indexOf('a-base') === 0 : h === 'noticias.html' ? cur.indexOf('noticia') === 0 : h === cur; }
+  function ativo(h) { return h === 'a-base.html' ? cur.indexOf('a-base') === 0 : h === 'noticias.html' ? cur.indexOf('noticia') === 0 : h === 'jogos.html' ? cur.indexOf('jogo') === 0 : h === cur; }
   function links(L) {
     return L.map(function (i) {
       return '<a href="' + i[0] + '"' + (ativo(i[0]) ? ' class="on" aria-current="page"' : '') + '>' + i[1] + '</a>';
